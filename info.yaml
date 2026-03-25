@@ -1,0 +1,7 @@
+# Tiny Tapeout project information
+project:
+  title: "TC Flipflop"      # 你的项目标题
+  author: "TC-flipflop"     # 你的名字（和表单一致）
+  description: "TC触发器设计" # 项目描述
+  tags: "flipflop, digital" # 标签（可选）
+  license: "MIT"            # 开源协议（推荐 MIT）
